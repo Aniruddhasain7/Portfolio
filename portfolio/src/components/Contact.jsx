@@ -80,11 +80,17 @@ const Contact = () => {
           <span>Start a Conversation</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3 text-center">
-          Get In <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">Touch</span>
+          Get In{" "}
+          <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
+            Touch
+          </span>
         </h2>
         <p className="text-sm sm:text-base text-zinc-400 max-w-[650px] mx-auto text-center leading-relaxed">
           Have an opportunity, collaboration idea, or just want to talk tech?
-          <span className="text-primary-red font-semibold"> I'd love to hear from you!</span>
+          <span className="text-primary-red font-semibold">
+            {" "}
+            I'd love to hear from you!
+          </span>
         </p>
       </div>
 
@@ -126,11 +132,7 @@ const Contact = () => {
               onClick={handleCopyEmail}
               title="Copy Email"
             >
-              {copied ? (
-                <FaCheck className="text-emerald-400" />
-              ) : (
-                <FaCopy />
-              )}
+              {copied ? <FaCheck className="text-emerald-400" /> : <FaCopy />}
               <span>{copied ? "Copied" : "Copy"}</span>
             </button>
           </div>
@@ -164,7 +166,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/aniruddha-sain-706220280"
+              href="https://www.linkedin.com/in/aniruddha-sain"
               target="_blank"
               rel="noreferrer"
               className="glass-card p-3.5 sm:p-4.5 flex flex-col items-center justify-center gap-2 text-zinc-400 no-underline hover:text-white hover:border-primary-red hover:-translate-y-1 transition-all group"
@@ -188,11 +190,16 @@ const Contact = () => {
         </div>
 
         <div className="glass-card p-6 sm:p-9">
-          <h3 className="text-xl sm:text-2xl font-bold text-white mb-6">Send a Message</h3>
+          <h3 className="text-xl sm:text-2xl font-bold text-white mb-6">
+            Send a Message
+          </h3>
           <form id="contact-form" onSubmit={handleSubmit}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
               <div className="flex flex-col gap-2">
-                <label htmlFor="user_name" className="text-xs sm:text-sm font-semibold text-zinc-300">
+                <label
+                  htmlFor="user_name"
+                  className="text-xs sm:text-sm font-semibold text-zinc-300"
+                >
                   Name
                 </label>
                 <input
@@ -206,7 +213,10 @@ const Contact = () => {
               </div>
 
               <div className="flex flex-col gap-2">
-                <label htmlFor="user_email" className="text-xs sm:text-sm font-semibold text-zinc-300">
+                <label
+                  htmlFor="user_email"
+                  className="text-xs sm:text-sm font-semibold text-zinc-300"
+                >
                   Email
                 </label>
                 <input
@@ -221,7 +231,10 @@ const Contact = () => {
             </div>
 
             <div className="flex flex-col gap-2 mb-4">
-              <label htmlFor="user_subject" className="text-xs sm:text-sm font-semibold text-zinc-300">
+              <label
+                htmlFor="user_subject"
+                className="text-xs sm:text-sm font-semibold text-zinc-300"
+              >
                 Subject
               </label>
               <input
@@ -234,7 +247,10 @@ const Contact = () => {
             </div>
 
             <div className="flex flex-col gap-2 mb-6">
-              <label htmlFor="user_message" className="text-xs sm:text-sm font-semibold text-zinc-300">
+              <label
+                htmlFor="user_message"
+                className="text-xs sm:text-sm font-semibold text-zinc-300"
+              >
                 Message
               </label>
               <textarea
