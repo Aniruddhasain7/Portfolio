@@ -4,9 +4,13 @@ A sleek, responsive developer portfolio built with **React 19**, **Tailwind CSS 
 
 ---
 
-<a href="https://aniruddha-sain.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-VIEW_PORTFOLIO-EF4444?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0a0a0a" alt="Live Demo" height="38" />
-</a>
+## 🚀 Live Demo
+
+<div align="center">
+  <a href="https://aniruddha-sain.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-VIEW_PORTFOLIO-EF4444?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0a0a0a" alt="Live Demo" height="38" />
+  </a>
+</div>
 
 ---
 
@@ -32,7 +36,7 @@ A sleek, responsive developer portfolio built with **React 19**, **Tailwind CSS 
 
 ## 🤝 Connect With Me
 
-<div align="left">
+<div align="center">
   <a href="https://www.linkedin.com/in/aniruddha-sain-706220280" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -40,6 +44,6 @@ A sleek, responsive developer portfolio built with **React 19**, **Tailwind CSS 
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:aniruddhasain315@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>

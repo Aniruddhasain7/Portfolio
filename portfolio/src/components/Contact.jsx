@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import emailjs from "@emailjs/browser";
 import {
   FaEnvelope,
@@ -72,16 +72,16 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto scroll-mt-[90px]"
+      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto"
     >
       <div className="text-center mb-12 flex flex-col items-center w-full">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-[0_0_15px_rgba(229,9,20,0.18)]">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-none md:shadow-[0_0_15px_rgba(229,9,20,0.18)]">
+          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-none md:shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
           <span>Start a Conversation</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3 text-center">
           Get In{" "}
-          <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
+          <span className="gradient-red-text drop-shadow-[0_0_8px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
             Touch
           </span>
         </h2>
@@ -96,10 +96,10 @@ const Contact = () => {
 
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-8 sm:gap-10 items-start w-full max-w-[1200px] mx-auto">
         <div className="flex flex-col gap-5">
-          <div className="glass-card p-6 sm:p-8">
+          <div className="rounded-[20px] border border-primary-red/20 p-6 sm:p-8">
             <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">
               Let's Build Something{" "}
-              <span className="gradient-red-text drop-shadow-[0_0_15px_rgba(229,9,20,0.35)]">
+              <span className="gradient-red-text drop-shadow-[0_0_6px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_15px_rgba(229,9,20,0.35)]">
                 Extraordinary
               </span>
             </h3>
@@ -109,7 +109,7 @@ const Contact = () => {
             </p>
           </div>
 
-          <div className="glass-card p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 transition-all duration-300">
+          <div className="rounded-[20px] border border-primary-red/20 p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-4">
               <div className="text-primary-red text-xl sm:text-2xl">
                 <FaEnvelope />
@@ -137,7 +137,7 @@ const Contact = () => {
             </button>
           </div>
 
-          <div className="glass-card p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 transition-all duration-300">
+          <div className="rounded-[20px] border border-primary-red/20 p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 transition-all duration-300">
             <div className="flex items-center gap-4">
               <div className="text-primary-red text-xl sm:text-2xl">
                 <FaMapMarkerAlt />
@@ -158,7 +158,7 @@ const Contact = () => {
               href="https://github.com/Aniruddhasain7"
               target="_blank"
               rel="noreferrer"
-              className="glass-card p-3.5 sm:p-4.5 flex flex-col items-center justify-center gap-2 text-zinc-400 no-underline hover:text-white hover:border-primary-red hover:-translate-y-1 transition-all group"
+              className="rounded-[20px] border border-primary-red/20 p-3.5 sm:p-4.5 flex flex-col items-center justify-center gap-2 text-zinc-400 no-underline hover:text-white hover:border-primary-red hover:-translate-y-1 transition-all group"
               aria-label="GitHub Profile"
             >
               <FaGithub className="text-primary-red text-xl group-hover:scale-110 transition-transform" />
@@ -169,7 +169,7 @@ const Contact = () => {
               href="https://www.linkedin.com/in/aniruddha-sain"
               target="_blank"
               rel="noreferrer"
-              className="glass-card p-3.5 sm:p-4.5 flex flex-col items-center justify-center gap-2 text-zinc-400 no-underline hover:text-white hover:border-primary-red hover:-translate-y-1 transition-all group"
+              className="rounded-[20px] border border-primary-red/20 p-3.5 sm:p-4.5 flex flex-col items-center justify-center gap-2 text-zinc-400 no-underline hover:text-white hover:border-primary-red hover:-translate-y-1 transition-all group"
               aria-label="LinkedIn Profile"
             >
               <FaLinkedin className="text-primary-red text-xl group-hover:scale-110 transition-transform" />
@@ -180,7 +180,7 @@ const Contact = () => {
               href="https://x.com/SainAniruddha"
               target="_blank"
               rel="noreferrer"
-              className="glass-card p-3.5 sm:p-4.5 flex flex-col items-center justify-center gap-2 text-zinc-400 no-underline hover:text-white hover:border-primary-red hover:-translate-y-1 transition-all group"
+              className="rounded-[20px] border border-primary-red/20 p-3.5 sm:p-4.5 flex flex-col items-center justify-center gap-2 text-zinc-400 no-underline hover:text-white hover:border-primary-red hover:-translate-y-1 transition-all group"
               aria-label="Twitter Profile"
             >
               <FaTwitter className="text-primary-red text-xl group-hover:scale-110 transition-transform" />
@@ -189,7 +189,7 @@ const Contact = () => {
           </div>
         </div>
 
-        <div className="glass-card p-6 sm:p-9">
+        <div className="rounded-[20px] border border-primary-red/20 p-6 sm:p-9">
           <h3 className="text-xl sm:text-2xl font-bold text-white mb-6">
             Send a Message
           </h3>
@@ -208,7 +208,7 @@ const Contact = () => {
                   name="user_name"
                   placeholder="Your Name"
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c]"
+                  className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_10px_rgba(229,9,20,0.2)] md:focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c]"
                 />
               </div>
 
@@ -225,7 +225,7 @@ const Contact = () => {
                   name="user_email"
                   placeholder="Your Email"
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c]"
+                  className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_10px_rgba(229,9,20,0.2)] md:focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c]"
                 />
               </div>
             </div>
@@ -259,13 +259,13 @@ const Contact = () => {
                 placeholder="Write your message here..."
                 required
                 rows={4}
-                className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c] resize-y min-h-[120px]"
+                className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_10px_rgba(229,9,20,0.2)] md:focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c] resize-y min-h-[120px]"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white font-bold text-sm sm:text-base border-none cursor-pointer flex items-center justify-center gap-2.5 shadow-[0_4px_25px_rgba(229,9,20,0.45)] hover:shadow-[0_8px_35px_rgba(229,9,20,0.7)] hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white font-bold text-sm sm:text-base border-none cursor-pointer flex items-center justify-center gap-2.5 shadow-[0_2px_10px_rgba(229,9,20,0.2)] md:shadow-[0_4px_25px_rgba(229,9,20,0.45)] md:hover:shadow-[0_8px_35px_rgba(229,9,20,0.7)] hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed"
               disabled={submitting}
             >
               <span>{submitting ? "Transmitting..." : "Send Message"}</span>

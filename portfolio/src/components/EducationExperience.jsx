@@ -1,4 +1,3 @@
-import React from "react";
 import { FaGraduationCap, FaBriefcase } from "react-icons/fa";
 
 const EducationExperience = () => {
@@ -7,7 +6,6 @@ const EducationExperience = () => {
       company: "Edunet Foundation",
       role: "AI & ML Intern",
       period: "Jan 2026 – Feb 2026",
-      type: "Internship",
       points: [
         "Architected and deployed predictive machine learning pipelines utilizing Python, Scikit-learn, Pandas, and NumPy.",
         "Engineered robust data preprocessing and feature selection pipelines, achieving enhanced model accuracy and inference speed.",
@@ -19,7 +17,6 @@ const EducationExperience = () => {
       company: "Edunet Foundation",
       role: "AI & Cloud Intern",
       period: "Jul 2025 – Aug 2025",
-      type: "Internship",
       points: [
         "Engineered AI-driven cloud native applications deployed on IBM Cloud infrastructure with serverless microservices.",
         "Integrated pre-trained AI/ML models into serverless cloud microservices for real-time inference and processing.",
@@ -34,7 +31,6 @@ const EducationExperience = () => {
       institution: "NSHM Knowledge Campus",
       degree: "B.Tech in Computer Science & Engineering",
       period: "Aug 2023 – Jun 2027",
-      status: "Currently Pursuing",
       points: [
         "Rigorous academic curriculum with deep emphasis on Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), and Database Management Systems (DBMS).",
         "Engaged in hands-on practical labs and project building involving Computer Networks, Operating Systems, and Applied AI.",
@@ -53,15 +49,15 @@ const EducationExperience = () => {
   return (
     <section
       id="experience"
-      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto scroll-mt-[90px]"
+      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto"
     >
       <div className="text-center mb-12 flex flex-col items-center w-full">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-[0_0_15px_rgba(229,9,20,0.18)]">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-none md:shadow-[0_0_15px_rgba(229,9,20,0.18)]">
+          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-none md:shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
           <span>Journey & Milestones</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3 text-center">
-          Experience & <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">Education</span>
+          Experience & <span className="gradient-red-text drop-shadow-[0_0_8px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">Education</span>
         </h2>
         <p className="text-sm sm:text-base text-zinc-400 max-w-[650px] mx-auto text-center leading-relaxed">
           My academic foundation and professional{" "}
@@ -85,13 +81,13 @@ const EducationExperience = () => {
               return (
                 <div key={index} className="relative pl-8 sm:pl-9">
                   {!isLast && (
-                    <div className="absolute left-[11px] top-7 -bottom-14 w-[2px] bg-gradient-to-b from-[#e50914] via-[#ff2a2a] to-[#e50914]/40 shadow-[0_0_8px_rgba(229,9,20,0.6)] pointer-events-none" />
+                    <div className="absolute left-[11px] top-7 -bottom-14 w-[2px] bg-gradient-to-b from-[#e50914] via-[#ff2a2a] to-[#e50914]/40 shadow-none md:shadow-[0_0_8px_rgba(229,9,20,0.6)] pointer-events-none" />
                   )}
                   <div className="absolute left-3 -translate-x-1/2 top-7 -translate-y-1/2 w-4 h-4 flex items-center justify-center z-10 pointer-events-none">
                     <span className="absolute w-5 h-5 rounded-full bg-primary-red/35 animate-ping opacity-60" />
                     <span className="relative w-3.5 h-3.5 rounded-full bg-[#ff1e27] border-2 border-black timeline-dot-glow" />
                   </div>
-                  <div className="glass-card p-5 sm:p-7 hover:translate-x-1.5 transition-all duration-300">
+                  <div className="rounded-[20px] border border-primary-red/20 p-5 sm:p-7 hover:translate-x-1.5 transition-all duration-300">
                     <div className="flex items-center justify-between flex-wrap gap-2 mb-2">
                       <h4 className="text-base sm:text-lg font-bold text-white">{exp.company}</h4>
                       <span className="inline-flex px-3 py-1 rounded-full bg-black/40 border border-primary-red/35 font-mono text-xs text-primary-red font-bold">
@@ -133,12 +129,12 @@ const EducationExperience = () => {
           <div className="flex flex-col gap-7">
             {education.map((edu, index) => (
               <div key={index} className="relative pl-8 sm:pl-9">
-                <div className="absolute left-[11px] top-7 h-44 w-[2px] bg-gradient-to-b from-[#e50914] via-[#e50914]/40 to-transparent shadow-[0_0_8px_rgba(229,9,20,0.5)] pointer-events-none" />
+                <div className="absolute left-[11px] top-7 h-44 w-[2px] bg-gradient-to-b from-[#e50914] via-[#e50914]/40 to-transparent shadow-none md:shadow-[0_0_8px_rgba(229,9,20,0.5)] pointer-events-none" />
                 <div className="absolute left-3 -translate-x-1/2 top-7 -translate-y-1/2 w-4 h-4 flex items-center justify-center z-10 pointer-events-none">
                   <span className="absolute w-5 h-5 rounded-full bg-primary-red/35 animate-ping opacity-60" />
                   <span className="relative w-3.5 h-3.5 rounded-full bg-[#ff1e27] border-2 border-black timeline-dot-glow" />
                 </div>
-                <div className="glass-card p-5 sm:p-7 hover:translate-x-1.5 transition-all duration-300">
+                <div className="rounded-[20px] border border-primary-red/20 p-5 sm:p-7 hover:translate-x-1.5 transition-all duration-300">
                   <div className="flex items-center justify-between flex-wrap gap-2 mb-2">
                     <h4 className="text-base sm:text-lg font-bold text-white">{edu.institution}</h4>
                     <span className="inline-flex px-3 py-1 rounded-full bg-black/40 border border-primary-red/35 font-mono text-xs text-primary-red font-bold">

@@ -1,10 +1,8 @@
-import React from "react";
 import { FaCode, FaServer, FaMicrochip } from "react-icons/fa6";
 
 const Skills = () => {
   const skillCategories = [
     {
-      category: "frontend",
       title: "Frontend Engineering",
       icon: <FaCode />,
       description:
@@ -18,7 +16,6 @@ const Skills = () => {
       ],
     },
     {
-      category: "backend",
       title: "Backend & Cloud",
       icon: <FaServer />,
       description:
@@ -27,12 +24,12 @@ const Skills = () => {
         { name: "Node.js", logo: "/assets/skill-logos/nodejs.svg" },
         { name: "Express.js", logo: "/assets/skill-logos/express.svg" },
         { name: "Flask", logo: "/assets/skill-logos/flask.svg" },
+        { name: "FastAPI", logo: "/assets/skill-logos/fastapi.svg" },
         { name: "PostgreSQL", logo: "/assets/skill-logos/postgresql.svg" },
         { name: "MongoDB", logo: "/assets/skill-logos/mongodb.svg" },
       ],
     },
     {
-      category: "aiml",
       title: "AI & ML",
       icon: <FaMicrochip />,
       description:
@@ -42,6 +39,7 @@ const Skills = () => {
         { name: "Pandas", logo: "/assets/skill-logos/pandas.svg" },
         { name: "NumPy", logo: "/assets/skill-logos/numpy.svg" },
         { name: "TensorFlow", logo: "/assets/skill-logos/TensorFlow.svg" },
+        { name: "PyTorch", logo: "/assets/skill-logos/pytorch.svg" },
         { name: "LangChain", logo: "/assets/skill-logos/Langchain.svg" },
       ],
     },
@@ -50,16 +48,16 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1360px] mx-auto scroll-mt-[90px]"
+      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1360px] mx-auto"
     >
       <div className="text-center mb-12 flex flex-col items-center w-full">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-[0_0_15px_rgba(229,9,20,0.18)]">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-none md:shadow-[0_0_15px_rgba(229,9,20,0.18)]">
+          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-none md:shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
           <span>Technical Toolkit</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3 text-center">
           Skills &{" "}
-          <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
+          <span className="gradient-red-text drop-shadow-[0_0_8px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
             Expertise
           </span>
         </h2>
@@ -76,7 +74,7 @@ const Skills = () => {
         {skillCategories.map((category, idx) => (
           <div
             key={category.title}
-            className={`glass-card p-5 sm:p-7 lg:p-8 flex flex-col min-h-[380px] sm:min-h-[410px] ${
+            className={`p-5 sm:p-7 lg:p-8 flex flex-col min-h-[380px] sm:min-h-[410px] ${
               idx === 2 ? "md:col-span-2 lg:col-span-1" : ""
             }`}
           >
@@ -98,9 +96,9 @@ const Skills = () => {
               {category.skills.map((skill) => (
                 <div
                   key={skill.name}
-                  className="group flex items-center gap-2.5 sm:gap-3 px-2.5 sm:px-3 py-2.5 rounded-xl bg-white/[0.02] border border-white/[0.06] hover:border-primary-red/40 hover:bg-primary-red/10 hover:-translate-y-1 transition-all duration-300 cursor-pointer select-none"
+                  className="group flex items-center gap-2.5 sm:gap-3 px-2.5 sm:px-3 py-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer select-none"
                 >
-                  <div className="w-8 h-8 sm:w-10 sm:h-10 p-1.5 rounded-lg bg-black/60 border border-white/10 flex-shrink-0 flex items-center justify-center transition-all duration-300">
+                  <div className="w-8 h-8 sm:w-10 sm:h-10 p-1 flex-shrink-0 flex items-center justify-center transition-all duration-300">
                     <img
                       src={skill.logo}
                       alt={skill.name}

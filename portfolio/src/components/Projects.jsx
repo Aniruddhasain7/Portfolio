@@ -1,4 +1,3 @@
-import React from "react";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const Projects = () => {
@@ -19,6 +18,23 @@ const Projects = () => {
       ],
       githubUrl: "https://github.com/Aniruddhasain7/Agri-ai",
       liveUrl: "https://agri-ai-5.vercel.app/",
+    },
+    {
+      id: "skycast",
+      title: "SkyCast – Real-Time Weather Dashboard",
+      image: "/assets/projects/skycast.png",
+      description:
+        "A responsive dark-glassmorphism weather application featuring live city autocomplete, geolocation detection, interactive 24-hour and 7-day forecasts, animated SVG weather and sun-cycle visuals, and instant °C/°F persistence.",
+      techStack: [
+        "React 19",
+        "Vite 8",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "Lucide Icons",
+        "Open-Meteo API",
+      ],
+      githubUrl: "https://github.com/Aniruddhasain7/SkyCast",
+      liveUrl: "https://skycast5.vercel.app/",
     },
     {
       id: "nexa",
@@ -62,23 +78,23 @@ const Projects = () => {
         "Recharts",
       ],
       githubUrl: "https://github.com/Aniruddhasain7/ExpenseMate",
-      liveUrl: "https://expense-tracker-27.vercel.app/",
+      liveUrl: "https://expense-mate-27.vercel.app/",
     },
   ];
 
   return (
     <section
       id="projects"
-      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto scroll-mt-[90px]"
+      className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto"
     >
       <div className="text-center mb-12 flex flex-col items-center w-full">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-[0_0_15px_rgba(229,9,20,0.18)]">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-none md:shadow-[0_0_15px_rgba(229,9,20,0.18)]">
+          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-none md:shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
           <span>Engineered Solutions</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3 text-center">
           Featured{" "}
-          <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
+          <span className="gradient-red-text drop-shadow-[0_0_8px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
             Projects
           </span>
         </h2>
@@ -91,32 +107,31 @@ const Projects = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-[1200px] mx-auto">
+      <div className="grid grid-cols-1 gap-14 sm:gap-16 md:gap-20 w-full max-w-[1200px] mx-auto">
         {projectList.map((project) => (
           <div
             key={project.id}
-            className="glass-card rounded-3xl overflow-hidden flex flex-col hover:-translate-y-2 transition-all duration-300 group"
+            className="flex flex-col md:flex-row items-center gap-6 md:gap-8 lg:gap-10 transition-all duration-300 group"
           >
-            <div className="relative w-full h-[200px] sm:h-[260px] overflow-hidden bg-black">
+            <div className="relative w-full md:w-[56%] lg:w-[58%] flex items-center justify-center flex-shrink-0">
               <img
                 src={project.image}
                 alt={project.title}
                 loading="lazy"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                className="w-full h-auto md:max-h-full object-contain rounded-2xl border border-white/10 shadow-[0_12px_30px_rgba(0,0,0,0.65)] transition-transform duration-500 group-hover:scale-[1.02]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#050505]/95 via-transparent to-transparent pointer-events-none"></div>
             </div>
 
-            <div className="p-5 sm:p-7 flex flex-col flex-1 justify-between">
+            <div className="flex flex-col flex-1 justify-center w-full">
               <div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">
                   {project.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed mb-5">
+                <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed text-justify mb-5">
                   {project.description}
                 </p>
 
-                <div className="flex flex-wrap gap-2 mb-6">
+                <div className="flex flex-wrap gap-2 mb-5">
                   {project.techStack.map((tech) => (
                     <span
                       key={tech}
@@ -133,7 +148,7 @@ const Projects = () => {
                   href={project.liveUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 py-2.5 sm:py-3 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white shadow-[0_4px_20px_rgba(229,9,20,0.4)] hover:shadow-[0_6px_25px_rgba(229,9,20,0.65)] hover:-translate-y-0.5 transition-all duration-200"
+                  className="flex-1 lg:max-w-[190px] inline-flex items-center justify-center gap-2 py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white shadow-[0_2px_10px_rgba(229,9,20,0.18)] md:shadow-[0_4px_20px_rgba(229,9,20,0.4)] md:hover:shadow-[0_6px_25px_rgba(229,9,20,0.65)] hover:-translate-y-0.5 transition-all duration-200"
                 >
                   <FaExternalLinkAlt className="text-xs" />
                   <span>Live Demo</span>
@@ -143,7 +158,7 @@ const Projects = () => {
                   href={project.githubUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 py-2.5 sm:py-3 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-semibold bg-black/40 border border-primary-red/35 text-zinc-200 hover:border-primary-red hover:text-primary-red hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(229,9,20,0.65),0_0_35px_rgba(229,9,20,0.35)] transition-all duration-200"
+                  className="flex-1 lg:max-w-[190px] inline-flex items-center justify-center gap-2 py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl text-xs sm:text-sm font-semibold bg-black/40 border border-primary-red/35 text-zinc-200 hover:border-primary-red hover:text-primary-red hover:-translate-y-0.5 md:hover:shadow-[0_0_20px_rgba(229,9,20,0.65),0_0_35px_rgba(229,9,20,0.35)] transition-all duration-200"
                 >
                   <FaGithub className="text-sm sm:text-base" />
                   <span>Source Code</span>
