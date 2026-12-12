@@ -16,7 +16,7 @@ const Skills = () => {
       ],
     },
     {
-      title: "Backend & Cloud",
+      title: "Backend & Database",
       icon: <FaServer />,
       description:
         "Architecting scalable microservices, robust REST APIs, and database systems.",

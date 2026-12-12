@@ -134,7 +134,7 @@ const EducationExperience = () => {
                   <span className="absolute w-5 h-5 rounded-full bg-primary-red/35 animate-ping opacity-60" />
                   <span className="relative w-3.5 h-3.5 rounded-full bg-[#ff1e27] border-2 border-black timeline-dot-glow" />
                 </div>
-                <div className="rounded-[20px] border border-primary-red/20 p-5 sm:p-7 hover:translate-x-1.5 transition-all duration-300">
+                <div className="rounded-[20px] border border-primary-red/20 p-5 sm:p-7 hover:translate-x-1.5 hover:border-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
                   <div className="flex items-center justify-between flex-wrap gap-2 mb-2">
                     <h4 className="text-base sm:text-lg font-bold text-white">{edu.institution}</h4>
                     <span className="inline-flex px-3 py-1 rounded-full bg-black/40 border border-primary-red/35 font-mono text-xs text-primary-red font-bold">
