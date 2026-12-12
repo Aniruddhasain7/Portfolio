@@ -24,13 +24,12 @@ const Projects = () => {
       title: "SkyCast – Real-Time Weather Dashboard",
       image: "/assets/projects/skycast.png",
       description:
-        "A responsive dark-glassmorphism weather application featuring live city autocomplete, geolocation detection, interactive 24-hour and 7-day forecasts, animated SVG weather and sun-cycle visuals, and instant °C/°F persistence.",
+        "An interactive dark-glassmorphism weather suite enabling users to detect local conditions, visualize hourly temperature trends and 7-day forecasts, and monitor detailed atmospheric metrics with accessible motion.",
       techStack: [
         "React 19",
         "Vite 8",
         "Tailwind CSS v4",
         "Framer Motion",
-        "Lucide Icons",
         "Open-Meteo API",
       ],
       githubUrl: "https://github.com/Aniruddhasain7/SkyCast",
@@ -38,20 +37,20 @@ const Projects = () => {
     },
     {
       id: "nexa",
-      title: "Nexa – AI Creation & Chat Platform",
+      title: "Nexa – Multimodal Full-Stack AI Assistant",
       image: "/assets/projects/nexa.png",
       description:
-        "A full-stack generative AI suite enabling users to chat with conversational AI, generate images from natural language prompts, and showcase discoveries in an interactive public gallery.",
-      techStack: ["MongoDB", "Express", "React", "Node.js", "Gemini AI", "JWT"],
+        "A MERN-stack generative AI suite enabling users to chat with multi-model Gemini AI, inspect images, camera captures, and documents in real time, and publish generated artwork to an interactive community feed.",
+      techStack: ["MongoDB", "Express", "React", "Node.js", "Gemini AI"],
       githubUrl: "https://github.com/Aniruddhasain7/Nexa",
       liveUrl: "https://nexa-7.vercel.app/",
     },
     {
       id: "docuask",
-      title: "DocuAsk – Document Intelligence RAG",
+      title: "DocuAsk – Multimodal RAG Document Q&A Platform",
       image: "/assets/projects/docuask.png",
       description:
-        "Retrieval-Augmented Generation (RAG) platform allowing users to upload complex PDF documents and converse in natural language for ultra-fast, citation-backed answers and executive summaries.",
+        "An AI-powered document intelligence platform enabling users to ingest multi-format files, decode embedded charts and visual diagrams with vision AI, and query content through conversational memory.",
       techStack: [
         "Python",
         "Streamlit",
@@ -75,7 +74,6 @@ const Projects = () => {
         "Express",
         "MongoDB",
         "Tailwind CSS",
-        "Recharts",
       ],
       githubUrl: "https://github.com/Aniruddhasain7/ExpenseMate",
       liveUrl: "https://expense-mate-27.vercel.app/",
@@ -88,13 +86,13 @@ const Projects = () => {
       className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto"
     >
       <div className="text-center mb-12 flex flex-col items-center w-full">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-none md:shadow-[0_0_15px_rgba(229,9,20,0.18)]">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-none md:shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-[0_0_15px_rgba(229,9,20,0.18)]">
+          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
           <span>Engineered Solutions</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3 text-center">
           Featured{" "}
-          <span className="gradient-red-text drop-shadow-[0_0_8px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
+          <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">
             Projects
           </span>
         </h2>
@@ -107,7 +105,7 @@ const Projects = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 gap-14 sm:gap-16 md:gap-20 w-full max-w-[1200px] mx-auto">
+      <div className="grid grid-cols-1 gap-20 sm:gap-24 md:gap-28 w-full max-w-[1200px] mx-auto">
         {projectList.map((project) => (
           <div
             key={project.id}
@@ -143,12 +141,12 @@ const Projects = () => {
                 </div>
               </div>
 
-              <div className="flex items-center gap-3 pt-4 border-t border-primary-red/15">
+              <div className="flex items-center gap-7 sm:gap-10 lg:gap-12 lg:justify-between pt-4 border-t border-primary-red/15">
                 <a
                   href={project.liveUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex-1 lg:max-w-[190px] inline-flex items-center justify-center gap-2 py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white shadow-[0_2px_10px_rgba(229,9,20,0.18)] md:shadow-[0_4px_20px_rgba(229,9,20,0.4)] md:hover:shadow-[0_6px_25px_rgba(229,9,20,0.65)] hover:-translate-y-0.5 transition-all duration-200"
+                  className="flex-1 lg:max-w-[186px] inline-flex items-center justify-center gap-2 py-[9.5px] sm:py-[11.5px] px-3 sm:px-4 lg:px-5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white shadow-[0_4px_20px_rgba(229,9,20,0.4)] hover:shadow-[0_6px_25px_rgba(229,9,20,0.65)] hover:-translate-y-0.5 transition-all duration-200"
                 >
                   <FaExternalLinkAlt className="text-xs" />
                   <span>Live Demo</span>
@@ -158,7 +156,7 @@ const Projects = () => {
                   href={project.githubUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex-1 lg:max-w-[190px] inline-flex items-center justify-center gap-2 py-2.5 sm:py-3 px-4 sm:px-5 rounded-xl text-xs sm:text-sm font-semibold bg-black/40 border border-primary-red/35 text-zinc-200 hover:border-primary-red hover:text-primary-red hover:-translate-y-0.5 md:hover:shadow-[0_0_20px_rgba(229,9,20,0.65),0_0_35px_rgba(229,9,20,0.35)] transition-all duration-200"
+                  className="flex-1 lg:max-w-[186px] inline-flex items-center justify-center gap-2 py-[9.5px] sm:py-[11.5px] px-3 sm:px-4 lg:px-5 rounded-xl text-xs sm:text-sm font-semibold bg-black/40 border border-primary-red/35 text-zinc-200 hover:border-primary-red hover:text-primary-red hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(229,9,20,0.65),0_0_35px_rgba(229,9,20,0.35)] transition-all duration-200"
                 >
                   <FaGithub className="text-sm sm:text-base" />
                   <span>Source Code</span>

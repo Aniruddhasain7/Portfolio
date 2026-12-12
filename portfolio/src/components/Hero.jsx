@@ -14,7 +14,7 @@ const Hero = () => {
           </span>
           <span className="inline-block text-white">
             Aniruddha{" "}
-            <span className="gradient-red-text drop-shadow-[0_0_10px_rgba(229,9,20,0.18)] md:drop-shadow-[0_0_35px_rgba(229,9,20,0.45)]">
+            <span className="gradient-red-text drop-shadow-[0_0_35px_rgba(229,9,20,0.45)]">
               Sain
             </span>
           </span>
@@ -40,7 +40,7 @@ const Hero = () => {
         <div className="flex items-center justify-center md:justify-start gap-3 sm:gap-4 flex-wrap mb-10 w-full">
           <a
             href="#projects"
-            className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white font-bold text-sm sm:text-[0.95rem] border border-white/20 shadow-[0_2px_10px_rgba(229,9,20,0.2)] md:shadow-[0_4px_25px_rgba(229,9,20,0.45)] md:hover:shadow-[0_8px_35px_rgba(229,9,20,0.7)] hover:-translate-y-0.5 transition-all duration-300"
+            className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-gradient-to-r from-[#e50914] via-[#ff2a2a] to-[#a80000] text-white font-bold text-sm sm:text-[0.95rem] border border-white/20 shadow-[0_4px_25px_rgba(229,9,20,0.45)] hover:shadow-[0_8px_35px_rgba(229,9,20,0.7)] hover:-translate-y-0.5 transition-all duration-300"
           >
             <span>Explore Projects</span>
             <FaArrowRight className="text-xs" />
@@ -48,7 +48,7 @@ const Hero = () => {
 
           <a
             href="#contact"
-            className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-[#0e0e0e]/90 text-zinc-200 font-semibold text-sm sm:text-[0.95rem] border border-primary-red/30 backdrop-blur-md hover:border-primary-red hover:text-primary-red hover:-translate-y-0.5 md:hover:shadow-[0_0_25px_rgba(229,9,20,0.65),0_0_45px_rgba(229,9,20,0.35)] transition-all duration-300"
+            className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-[#0e0e0e]/90 text-zinc-200 font-semibold text-sm sm:text-[0.95rem] border border-primary-red/30 backdrop-blur-md hover:border-primary-red hover:text-primary-red hover:-translate-y-0.5 hover:shadow-[0_0_25px_rgba(229,9,20,0.65),0_0_45px_rgba(229,9,20,0.35)] transition-all duration-300"
           >
             <span>Let's Connect</span>
           </a>
@@ -57,7 +57,7 @@ const Hero = () => {
         <div className="grid grid-cols-3 gap-2 sm:gap-4 pt-7 border-t border-primary-red/20 w-full max-w-[520px] md:max-w-none">
           <div className="flex flex-col">
             <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none mb-1.5">
-              4<span className="text-primary-red drop-shadow-none md:drop-shadow-[0_0_15px_#e50914]">+</span>
+              4<span className="text-primary-red drop-shadow-[0_0_15px_#e50914]">+</span>
             </div>
             <div className="text-[0.68rem] sm:text-xs font-semibold text-zinc-500 uppercase tracking-wider">
               Production Projects
@@ -66,7 +66,7 @@ const Hero = () => {
 
           <div className="flex flex-col">
             <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none mb-1.5">
-              2<span className="text-primary-red drop-shadow-none md:drop-shadow-[0_0_15px_#e50914]">+</span>
+              2<span className="text-primary-red drop-shadow-[0_0_15px_#e50914]">+</span>
             </div>
             <div className="text-[0.68rem] sm:text-xs font-semibold text-zinc-500 uppercase tracking-wider">
               AI & Cloud Internships
@@ -75,7 +75,7 @@ const Hero = () => {
 
           <div className="flex flex-col">
             <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none mb-1.5">
-              15<span className="text-primary-red drop-shadow-none md:drop-shadow-[0_0_15px_#e50914]">+</span>
+              15<span className="text-primary-red drop-shadow-[0_0_15px_#e50914]">+</span>
             </div>
             <div className="text-[0.68rem] sm:text-xs font-semibold text-zinc-500 uppercase tracking-wider">
               Core Technologies
@@ -89,15 +89,15 @@ const Hero = () => {
           <img
             src="/assets/profile.png"
             alt="Aniruddha Sain"
-            className="w-full max-w-[230px] sm:max-w-[320px] md:max-w-[420px] h-auto object-contain drop-shadow-[0_12px_25px_rgba(0,0,0,0.8)] md:drop-shadow-[0_0_25px_rgba(229,9,20,0.2)] transition-transform duration-500 hover:scale-[1.02]"
+            className="w-full max-w-[230px] sm:max-w-[320px] md:max-w-[420px] h-auto object-contain drop-shadow-[0_0_25px_rgba(229,9,20,0.2)] transition-transform duration-500 hover:scale-[1.02]"
           />
 
-          <div className="flex absolute top-1 -left-1 sm:top-2.5 sm:left-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_6px_16px_rgba(0,0,0,0.8),0_0_6px_rgba(229,9,20,0.12)] md:shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip whitespace-nowrap select-none md:hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">
+          <div className="flex absolute top-1 -left-1 sm:top-2.5 sm:left-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip whitespace-nowrap select-none hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">
             <FaMicrochip className="text-primary-red text-xs sm:text-base flex-shrink-0" />
             <span>AI & Deep Learning</span>
           </div>
 
-          <div className="flex absolute bottom-2 -right-1 sm:bottom-5 sm:right-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_6px_16px_rgba(0,0,0,0.8),0_0_6px_rgba(229,9,20,0.12)] md:shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip [animation-delay:2.5s] whitespace-nowrap select-none md:hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">
+          <div className="flex absolute bottom-2 -right-1 sm:bottom-5 sm:right-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip [animation-delay:2.5s] whitespace-nowrap select-none hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">
             <FaCode className="text-primary-red text-xs sm:text-base flex-shrink-0" />
             <span>Full-Stack Engineer</span>
           </div>

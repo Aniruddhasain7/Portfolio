@@ -14,12 +14,12 @@ const About = () => {
       className="relative z-10 py-16 sm:py-24 px-4 sm:px-6 w-full max-w-[1280px] mx-auto"
     >
       <div className="text-center mb-12 flex flex-col items-center w-full">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-none md:shadow-[0_0_15px_rgba(229,9,20,0.18)]">
-          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-none md:shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/40 border border-primary-red/35 text-primary-red font-mono text-xs font-bold uppercase tracking-wider mb-4 shadow-[0_0_15px_rgba(229,9,20,0.18)]">
+          <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-[0_0_10px_#e50914] animate-pulse-dot"></span>
           <span>About Me</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3 text-center">
-          Who I <span className="gradient-red-text drop-shadow-[0_0_8px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">Am</span>
+          Who I <span className="gradient-red-text drop-shadow-[0_0_20px_rgba(229,9,20,0.35)]">Am</span>
         </h2>
         <p className="text-sm sm:text-base text-zinc-400 max-w-[650px] mx-auto text-center leading-relaxed">
           A quick look into my background, interests, and what I enjoy building.
@@ -31,7 +31,7 @@ const About = () => {
           <div>
             <h3 className="text-2xl sm:text-3xl font-bold text-white mb-5">
               Hi, I'm{" "}
-              <span className="gradient-red-text drop-shadow-[0_0_6px_rgba(229,9,20,0.15)] md:drop-shadow-[0_0_15px_rgba(229,9,20,0.35)]">
+              <span className="gradient-red-text drop-shadow-[0_0_15px_rgba(229,9,20,0.35)]">
                 Aniruddha Sain
               </span>
             </h3>

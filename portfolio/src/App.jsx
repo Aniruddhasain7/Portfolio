@@ -31,14 +31,14 @@ function App() {
     <div className="relative min-h-screen flex flex-col items-center w-full overflow-x-hidden bg-black text-[#f8fafc]">
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-black">
         <div
-          className="absolute -top-[80px] -right-[80px] md:-top-[120px] md:-right-[100px] w-[280px] h-[280px] md:w-[600px] md:h-[600px] rounded-full blur-[45px] md:blur-[60px] opacity-35 md:opacity-100 animate-float-slow"
+          className="absolute -top-[80px] -right-[80px] md:-top-[120px] md:-right-[100px] w-[280px] h-[280px] md:w-[600px] md:h-[600px] rounded-full blur-[60px] opacity-100 animate-float-slow"
           style={{
             background:
               "radial-gradient(circle, rgba(229, 9, 20, 0.16) 0%, rgba(229, 9, 20, 0) 65%)",
           }}
         />
         <div
-          className="absolute top-[45%] -left-[90px] md:-left-[150px] w-[300px] h-[300px] md:w-[650px] md:h-[650px] rounded-full blur-[50px] md:blur-[70px] opacity-35 md:opacity-100 animate-float-slow-rev"
+          className="absolute top-[45%] -left-[90px] md:-left-[150px] w-[300px] h-[300px] md:w-[650px] md:h-[650px] rounded-full blur-[70px] opacity-100 animate-float-slow-rev"
           style={{
             background:
               "radial-gradient(circle, rgba(229, 9, 20, 0.13) 0%, rgba(229, 9, 20, 0) 65%)",
