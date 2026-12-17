@@ -40,7 +40,7 @@ const Projects = () => {
       title: "Nexa – Multimodal Full-Stack AI Assistant",
       image: "/assets/projects/nexa.png",
       description:
-        "A MERN-stack generative AI suite enabling users to chat with multi-model Gemini AI, inspect images, camera captures, and documents in real time, and publish generated artwork to an interactive community feed.",
+        "A MERN-stack generative AI suite enabling users to chat with multi-model Gemini AI, analyze images, live camera captures, and documents in real time, generate AI artwork, and organize all assets in a personal media and files library.",
       techStack: ["MongoDB", "Express", "React", "Node.js", "Gemini AI"],
       githubUrl: "https://github.com/Aniruddhasain7/Nexa",
       liveUrl: "https://nexa-7.vercel.app/",
