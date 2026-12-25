@@ -5,7 +5,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="flex flex-col md:flex-row items-center justify-between pt-19 sm:pt-29 pb-12 sm:pb-16 gap-9 w-full max-w-[1280px] mx-auto px-4 sm:px-6 relative z-10"
+      className="flex flex-col md:flex-row items-center justify-between pt-24 sm:pt-29 pb-12 sm:pb-16 gap-9 w-full max-w-[1280px] mx-auto px-4 sm:px-6 relative z-10"
     >
       <div className="flex-1 max-w-[600px] flex flex-col items-center md:items-start text-center md:text-left">
         <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold leading-[1.15] tracking-tight mb-5 text-white">
@@ -53,41 +53,12 @@ const Hero = () => {
             <span>Let's Connect</span>
           </a>
         </div>
-
-        <div className="grid grid-cols-3 gap-2 sm:gap-4 pt-7 border-t border-primary-red/20 w-full max-w-[520px] md:max-w-none">
-          <div className="flex flex-col">
-            <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none mb-1.5">
-              4<span className="text-primary-red drop-shadow-[0_0_15px_#e50914]">+</span>
-            </div>
-            <div className="text-[0.68rem] sm:text-xs font-semibold text-zinc-500 uppercase tracking-wider">
-              Production Projects
-            </div>
-          </div>
-
-          <div className="flex flex-col">
-            <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none mb-1.5">
-              2<span className="text-primary-red drop-shadow-[0_0_15px_#e50914]">+</span>
-            </div>
-            <div className="text-[0.68rem] sm:text-xs font-semibold text-zinc-500 uppercase tracking-wider">
-              AI & Cloud Internships
-            </div>
-          </div>
-
-          <div className="flex flex-col">
-            <div className="text-2xl sm:text-3xl font-extrabold text-white leading-none mb-1.5">
-              15<span className="text-primary-red drop-shadow-[0_0_15px_#e50914]">+</span>
-            </div>
-            <div className="text-[0.68rem] sm:text-xs font-semibold text-zinc-500 uppercase tracking-wider">
-              Core Technologies
-            </div>
-          </div>
-        </div>
       </div>
 
       <div className="flex-1 flex justify-center items-center relative max-w-[360px] md:max-w-[480px] w-full mt-6 md:mt-0">
         <div className="relative flex justify-center items-center w-full">
           <img
-            src="/assets/profile.png"
+            src="/assets/profile2.png"
             alt="Aniruddha Sain"
             className="w-full max-w-[230px] sm:max-w-[320px] md:max-w-[420px] h-auto object-contain drop-shadow-[0_0_25px_rgba(229,9,20,0.2)] transition-transform duration-500 hover:scale-[1.02]"
           />
@@ -99,7 +70,7 @@ const Hero = () => {
 
           <div className="flex absolute bottom-2 -right-1 sm:bottom-5 sm:right-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip [animation-delay:2.5s] whitespace-nowrap select-none hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">
             <FaCode className="text-primary-red text-xs sm:text-base flex-shrink-0" />
-            <span>Full-Stack Engineer</span>
+            <span>Full-Stack Developer</span>
           </div>
         </div>
       </div>
