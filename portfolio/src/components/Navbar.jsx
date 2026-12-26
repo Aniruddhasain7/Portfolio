@@ -142,16 +142,13 @@ const Navbar = () => {
                   key={link.href}
                   href={link.href}
                   onClick={handleLinkClick}
-                  className={`min-h-[44px] px-4 py-2.5 rounded-xl flex items-center justify-between text-[0.95rem] font-semibold transition-all active:scale-[0.99] ${
+                  className={`min-h-[44px] px-4 py-2.5 rounded-xl flex items-center text-[0.95rem] font-semibold transition-all active:scale-[0.99] ${
                     isActive
-                      ? "text-white bg-primary-red/15 border border-primary-red/40 shadow-[0_0_16px_rgba(229,9,20,0.18)]"
+                      ? "text-white border border-primary-red/60"
                       : "text-zinc-300 border border-transparent hover:text-white hover:bg-white/5"
                   }`}
                 >
-                  <span>{link.label}</span>
-                  {isActive && (
-                    <span className="w-1.5 h-1.5 rounded-full bg-primary-red shadow-[0_0_8px_#e50914]" />
-                  )}
+                  {link.label}
                 </a>
               );
             })}
