@@ -55,12 +55,12 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className="flex-1 flex justify-center items-center relative max-w-[360px] md:max-w-[480px] w-full mt-6 md:mt-0">
+      <div className="flex-1 flex justify-center items-center relative max-w-[320px] md:max-w-[440px] w-full mt-6 md:mt-0">
         <div className="relative flex justify-center items-center w-full">
           <img
             src="/assets/profile2.png"
             alt="Aniruddha Sain"
-            className="w-full max-w-[230px] sm:max-w-[320px] md:max-w-[420px] h-auto object-contain drop-shadow-[0_0_25px_rgba(229,9,20,0.2)] transition-transform duration-500 hover:scale-[1.02]"
+            className="w-full max-w-[200px] sm:max-w-[280px] md:max-w-[360px] h-auto object-contain drop-shadow-[0_0_25px_rgba(229,9,20,0.2)] transition-transform duration-500 hover:scale-[1.02]"
           />
 
           <div className="flex absolute top-1 -left-1 sm:top-2.5 sm:left-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip whitespace-nowrap select-none hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">
