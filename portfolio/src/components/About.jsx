@@ -24,8 +24,8 @@ const About = () => {
         </p>
       </div>
 
-      <div className="w-full max-w-[1100px] mx-auto">
-        <div className="relative p-6 sm:p-8 md:p-10 grid grid-cols-1 md:grid-cols-[1.6fr_0.9fr] gap-8 md:gap-10 items-center">
+      <div className="w-full max-w-[1000px] mx-auto">
+        <div className="relative p-6 sm:p-8 md:p-10 grid grid-cols-1 md:grid-cols-[minmax(0,560px)_auto] justify-center gap-8 md:gap-14 items-center">
           <div>
             <h3 className="text-2xl sm:text-3xl font-bold text-white mb-5">
               Hi, I'm{" "}
@@ -49,28 +49,28 @@ const About = () => {
           </div>
 
           <div className="flex flex-col gap-3">
-            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+            <div className="flex items-center gap-3.5 px-4 py-3.5 bg-transparent text-sm text-zinc-200 font-medium">
               <FaGraduationCap className="text-primary-red text-base flex-shrink-0" />
               <div className="flex flex-col">
                 <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Education</span>
                 <span>B.Tech in CSE (2023 – 2027)</span>
               </div>
             </div>
-            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+            <div className="flex items-center gap-3.5 px-4 py-3.5 bg-transparent text-sm text-zinc-200 font-medium">
               <FaMapMarkerAlt className="text-primary-red text-base flex-shrink-0" />
               <div className="flex flex-col">
                 <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Location</span>
                 <span>Durgapur, India</span>
               </div>
             </div>
-            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+            <div className="flex items-center gap-3.5 px-4 py-3.5 bg-transparent text-sm text-zinc-200 font-medium">
               <FaCode className="text-primary-red text-base flex-shrink-0" />
               <div className="flex flex-col">
                 <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Focus</span>
                 <span>Web & AI Developer</span>
               </div>
             </div>
-            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+            <div className="flex items-center gap-3.5 px-4 py-3.5 bg-transparent text-sm text-zinc-200 font-medium">
               <FaRocket className="text-primary-red text-base flex-shrink-0" />
               <div className="flex flex-col">
                 <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Status</span>
