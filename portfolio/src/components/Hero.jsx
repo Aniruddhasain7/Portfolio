@@ -58,7 +58,7 @@ const Hero = () => {
       <div className="flex-1 flex justify-center items-center relative max-w-[320px] md:max-w-[440px] w-full mt-6 md:mt-0">
         <div className="relative flex justify-center items-center w-full">
           <img
-            src="/assets/profile2.png"
+            src="/assets/profile.png"
             alt="Aniruddha Sain"
             className="w-full max-w-[200px] sm:max-w-[280px] md:max-w-[360px] h-auto object-contain drop-shadow-[0_0_25px_rgba(229,9,20,0.2)] transition-transform duration-500 hover:scale-[1.02]"
           />
