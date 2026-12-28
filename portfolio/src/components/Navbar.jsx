@@ -5,7 +5,7 @@ const navLinks = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
-  { label: "Experience", href: "#experience" },
+  { label: "Education", href: "#education" },
   { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
 ];
@@ -19,7 +19,7 @@ const Navbar = () => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
 
-      const sectionIds = ["home", "about", "skills", "experience", "projects", "contact"];
+      const sectionIds = ["home", "about", "skills", "education", "projects", "contact"];
       const scrollPos = window.scrollY + 140;
 
       for (let i = sectionIds.length - 1; i >= 0; i--) {
@@ -90,9 +90,6 @@ const Navbar = () => {
             className="justify-self-start text-lg sm:text-xl font-extrabold tracking-tight text-white hover:opacity-90 transition-opacity"
           >
             Aniruddha
-            <span className="text-primary-red drop-shadow-[0_0_12px_rgba(229,9,20,0.7)]">
-              .
-            </span>
           </a>
 
           <div className="hidden md:flex items-center justify-center justify-self-center gap-7">

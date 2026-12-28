@@ -48,7 +48,7 @@ const Hero = () => {
 
           <a
             href="#contact"
-            className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-[#0e0e0e]/90 text-zinc-200 font-semibold text-sm sm:text-[0.95rem] border border-primary-red/30 backdrop-blur-md hover:border-primary-red hover:text-primary-red hover:-translate-y-0.5 hover:shadow-[0_0_25px_rgba(229,9,20,0.65),0_0_45px_rgba(229,9,20,0.35)] transition-all duration-300"
+            className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-transparent text-zinc-200 font-semibold text-sm sm:text-[0.95rem] border border-primary-red hover:border-[#ff2a2a] hover:-translate-y-0.5 hover:shadow-[0_0_25px_rgba(229,9,20,0.65),0_0_45px_rgba(229,9,20,0.35)] transition-all duration-300"
           >
             <span>Let's Connect</span>
           </a>

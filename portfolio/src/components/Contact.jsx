@@ -96,7 +96,7 @@ const Contact = () => {
 
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-8 sm:gap-10 items-start w-full max-w-[1200px] mx-auto">
         <div className="flex flex-col gap-5">
-          <div className="rounded-[20px] border border-primary-red/20 p-6 sm:p-8">
+          <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-6 sm:p-8 hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
             <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">
               Let's Build Something{" "}
               <span className="gradient-red-text drop-shadow-[0_0_15px_rgba(229,9,20,0.35)]">
@@ -109,7 +109,7 @@ const Contact = () => {
             </p>
           </div>
 
-          <div className="rounded-[20px] border border-primary-red/20 p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 hover:border-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
+          <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
             <div className="flex items-center gap-4">
               <div className="text-primary-red text-xl sm:text-2xl">
                 <FaEnvelope />
@@ -137,7 +137,7 @@ const Contact = () => {
             </button>
           </div>
 
-          <div className="rounded-[20px] border border-primary-red/20 p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 hover:border-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
+          <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
             <div className="flex items-center gap-4">
               <div className="text-primary-red text-xl sm:text-2xl">
                 <FaMapMarkerAlt />
@@ -189,7 +189,7 @@ const Contact = () => {
           </div>
         </div>
 
-        <div className="rounded-[20px] border border-primary-red/20 p-6 sm:p-9 hover:-translate-y-1 hover:border-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] focus-within:border-primary-red focus-within:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
+        <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-6 sm:p-9 hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] focus-within:border-primary-red focus-within:border-l-primary-red focus-within:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
           <h3 className="text-xl sm:text-2xl font-bold text-white mb-6">
             Send a Message
           </h3>
@@ -208,7 +208,7 @@ const Contact = () => {
                   name="user_name"
                   placeholder="Your Name"
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c]"
+                  className="w-full px-4 py-3 rounded-xl bg-transparent border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-transparent"
                 />
               </div>
 
@@ -225,7 +225,7 @@ const Contact = () => {
                   name="user_email"
                   placeholder="Your Email"
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c]"
+                  className="w-full px-4 py-3 rounded-xl bg-transparent border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-transparent"
                 />
               </div>
             </div>
@@ -242,7 +242,7 @@ const Contact = () => {
                 type="text"
                 name="user_subject"
                 placeholder="Your Subject"
-                className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c]"
+                className="w-full px-4 py-3 rounded-xl bg-transparent border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-transparent"
               />
             </div>
 
@@ -259,7 +259,7 @@ const Contact = () => {
                 placeholder="Write your message here..."
                 required
                 rows={4}
-                className="w-full px-4 py-3 rounded-xl bg-[#080808]/90 border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-[#0c0c0c] resize-y min-h-[120px]"
+                className="w-full px-4 py-3 rounded-xl bg-transparent border border-primary-red/20 text-white text-sm outline-none transition-all duration-200 focus:border-primary-red focus:shadow-[0_0_20px_rgba(229,9,20,0.4)] focus:bg-transparent resize-y min-h-[120px]"
               ></textarea>
             </div>
 

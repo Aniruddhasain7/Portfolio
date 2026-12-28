@@ -1,8 +1,6 @@
 import {
   FaGraduationCap,
   FaMapMarkerAlt,
-  FaLightbulb,
-  FaCompass,
   FaCode,
   FaRocket,
 } from "react-icons/fa";
@@ -26,8 +24,8 @@ const About = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-6 w-full max-w-[1200px] mx-auto">
-        <div className="md:row-span-2 p-6 sm:p-8 md:p-10 flex flex-col justify-between">
+      <div className="w-full max-w-[1100px] mx-auto">
+        <div className="relative p-6 sm:p-8 md:p-10 grid grid-cols-1 md:grid-cols-[1.6fr_0.9fr] gap-8 md:gap-10 items-center">
           <div>
             <h3 className="text-2xl sm:text-3xl font-bold text-white mb-5">
               Hi, I'm{" "}
@@ -35,75 +33,51 @@ const About = () => {
                 Aniruddha Sain
               </span>
             </h3>
-            <p className="text-zinc-400 text-sm sm:text-base leading-relaxed mb-5">
+            <p className="text-zinc-400 text-sm sm:text-base leading-relaxed mb-4">
               I am a <strong className="text-zinc-200 font-semibold">Computer Science & Engineering</strong> student at{" "}
               <strong className="text-zinc-200 font-semibold">NSHM Knowledge Campus</strong> (2023–2027) based in Durgapur, West Bengal.
             </p>
-            <p className="text-zinc-400 text-sm sm:text-base leading-relaxed mb-5">
+            <p className="text-zinc-400 text-sm sm:text-base leading-relaxed mb-4">
               I enjoy building practical software that solves real problems. Whether it is 
               creating intelligent AI-driven applications or developing clean, responsive 
               web experiences, I love turning ideas into working digital products.
             </p>
-            <p className="text-zinc-400 text-sm sm:text-base leading-relaxed mb-5">
+            <p className="text-zinc-400 text-sm sm:text-base leading-relaxed">
               I focus on writing clean, readable code and constantly learning new things to improve 
               as a developer.
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-2.5 mt-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-black/40 border border-primary-red/30 text-xs sm:text-sm text-zinc-200 font-semibold transition-all hover:bg-primary-red/15 hover:border-primary-red">
-              <FaGraduationCap className="text-primary-red" />
-              <span>B.Tech in CSE (2023 – 2027)</span>
+          <div className="flex flex-col gap-3">
+            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+              <FaGraduationCap className="text-primary-red text-base flex-shrink-0" />
+              <div className="flex flex-col">
+                <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Education</span>
+                <span>B.Tech in CSE (2023 – 2027)</span>
+              </div>
             </div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-black/40 border border-primary-red/30 text-xs sm:text-sm text-zinc-200 font-semibold transition-all hover:bg-primary-red/15 hover:border-primary-red">
-              <FaMapMarkerAlt className="text-primary-red" />
-              <span>Durgapur, India</span>
+            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+              <FaMapMarkerAlt className="text-primary-red text-base flex-shrink-0" />
+              <div className="flex flex-col">
+                <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Location</span>
+                <span>Durgapur, India</span>
+              </div>
             </div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-black/40 border border-primary-red/30 text-xs sm:text-sm text-zinc-200 font-semibold transition-all hover:bg-primary-red/15 hover:border-primary-red">
-              <FaCode className="text-primary-red" />
-              <span>Web & AI Developer</span>
+            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+              <FaCode className="text-primary-red text-base flex-shrink-0" />
+              <div className="flex flex-col">
+                <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Focus</span>
+                <span>Web & AI Developer</span>
+              </div>
             </div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-black/40 border border-primary-red/30 text-xs sm:text-sm text-zinc-200 font-semibold transition-all hover:bg-primary-red/15 hover:border-primary-red">
-              <FaRocket className="text-primary-red" />
-              <span>Open to Opportunities</span>
+            <div className="flex items-center gap-3.5 px-4 py-3.5 rounded-xl border border-white/[0.06] bg-transparent text-sm text-zinc-200 font-medium transition-all hover:border-primary-red/40">
+              <FaRocket className="text-primary-red text-base flex-shrink-0" />
+              <div className="flex flex-col">
+                <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Status</span>
+                <span>Open to Opportunities</span>
+              </div>
             </div>
           </div>
-        </div>
-
-        <div className="p-6 sm:p-8 flex flex-col justify-center">
-          <div className="text-primary-red text-2xl mb-4">
-            <FaLightbulb />
-          </div>
-          <h4 className="text-lg sm:text-xl font-bold text-white mb-2.5">
-            What I Care About
-          </h4>
-          <p className="text-zinc-400 text-sm sm:text-[0.95rem] leading-relaxed">
-            Writing clean, maintainable code, keeping things simple, and building software that people actually enjoy using.
-          </p>
-          <a
-            href="#experience"
-            className="inline-flex items-center gap-1.5 text-primary-red text-sm font-bold no-underline mt-4 transition-all hover:gap-2.5 hover:drop-shadow-[0_0_10px_#e50914]"
-          >
-            My Journey →
-          </a>
-        </div>
-
-        <div className="p-6 sm:p-8 flex flex-col justify-center">
-          <div className="text-primary-red text-2xl mb-4">
-            <FaCompass />
-          </div>
-          <h4 className="text-lg sm:text-xl font-bold text-white mb-2.5">
-            Continuous Learning
-          </h4>
-          <p className="text-zinc-400 text-sm sm:text-[0.95rem] leading-relaxed">
-            Always curious about new technologies, experimenting with personal projects, and growing with every challenge.
-          </p>
-          <a
-            href="#projects"
-            className="inline-flex items-center gap-1.5 text-primary-red text-sm font-bold no-underline mt-4 transition-all hover:gap-2.5 hover:drop-shadow-[0_0_10px_#e50914]"
-          >
-            View Projects →
-          </a>
         </div>
       </div>
     </section>

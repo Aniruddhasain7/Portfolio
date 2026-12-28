@@ -41,34 +41,12 @@
   }
 }
 
-@keyframes timeline-dot-pulse {
-  0%,
-  100% {
-    transform: scale(1);
-    box-shadow:
-      0 0 10px #e50914,
-      0 0 20px #e50914,
-      0 0 35px rgba(229, 9, 20, 0.75);
-  }
-  50% {
-    transform: scale(1.28);
-    box-shadow:
-      0 0 16px #ff2a2a,
-      0 0 32px #e50914,
-      0 0 50px rgba(229, 9, 20, 0.95);
-  }
-}
-
 .animate-float-chip {
   animation: float-chip 5s ease-in-out infinite alternate;
 }
 
 .animate-pulse-dot {
   animation: pulse-dot 2s infinite;
-}
-
-.timeline-dot-glow {
-  animation: timeline-dot-pulse 2s ease-in-out infinite;
 }
 
 .animate-toast-slide {

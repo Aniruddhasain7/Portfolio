@@ -3,7 +3,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
 import Skills from "./components/Skills";
-import EducationExperience from "./components/EducationExperience";
+import Education from "./components/Education";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import { FaArrowUp } from "react-icons/fa";
@@ -35,7 +35,7 @@ function App() {
         <Hero />
         <About />
         <Skills />
-        <EducationExperience />
+        <Education />
         <Projects />
         <Contact />
       </main>
