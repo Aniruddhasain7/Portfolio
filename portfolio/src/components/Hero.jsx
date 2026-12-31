@@ -65,7 +65,7 @@ const Hero = () => {
 
           <div className="flex absolute top-1 -left-1 sm:top-2.5 sm:left-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip whitespace-nowrap select-none hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">
             <FaMicrochip className="text-primary-red text-xs sm:text-base flex-shrink-0" />
-            <span>AI & Deep Learning</span>
+            <span>AI & Machine Learning</span>
           </div>
 
           <div className="flex absolute bottom-2 -right-1 sm:bottom-5 sm:right-0 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#0c0c0c]/90 border border-primary-red backdrop-blur-md shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(229,9,20,0.3)] items-center gap-1.5 sm:gap-2 text-[0.72rem] sm:text-sm font-bold text-white z-10 animate-float-chip [animation-delay:2.5s] whitespace-nowrap select-none hover:shadow-[0_0_25px_rgba(229,9,20,0.6)] transition-shadow duration-300">

@@ -60,7 +60,7 @@ const About = () => {
               <FaMapMarkerAlt className="text-primary-red text-base flex-shrink-0" />
               <div className="flex flex-col">
                 <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Location</span>
-                <span>Durgapur, India</span>
+                <span>West Bengal, India</span>
               </div>
             </div>
             <div className="flex items-center gap-3.5 px-4 py-3.5 bg-transparent text-sm text-zinc-200 font-medium">

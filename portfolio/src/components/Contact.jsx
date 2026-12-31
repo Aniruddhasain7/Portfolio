@@ -7,13 +7,10 @@ import {
   FaLinkedin,
   FaTwitter,
   FaPaperPlane,
-  FaCheck,
-  FaCopy,
 } from "react-icons/fa";
 import { HiSparkles } from "react-icons/hi2";
 
 const Contact = () => {
-  const [copied, setCopied] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [toastMessage, setToastMessage] = useState(null);
 
@@ -28,15 +25,6 @@ const Contact = () => {
     setTimeout(() => {
       setToastMessage(null);
     }, 4000);
-  };
-
-  const handleCopyEmail = () => {
-    const email = "aniruddhasain315@gmail.com";
-    navigator.clipboard.writeText(email).then(() => {
-      setCopied(true);
-      showToast("Email address copied to clipboard! 📋", "success");
-      setTimeout(() => setCopied(false), 2500);
-    });
   };
 
   const handleSubmit = (e) => {
@@ -109,7 +97,7 @@ const Contact = () => {
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
+          <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-4 sm:p-5 flex items-center hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
             <div className="flex items-center gap-4">
               <div className="text-primary-red text-xl sm:text-2xl">
                 <FaEnvelope />
@@ -126,18 +114,9 @@ const Contact = () => {
                 </a>
               </div>
             </div>
-            <button
-              type="button"
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-red/10 border border-primary-red/30 text-primary-red text-xs font-bold hover:bg-primary-red hover:text-white transition-all cursor-pointer flex-shrink-0 ml-2"
-              onClick={handleCopyEmail}
-              title="Copy Email"
-            >
-              {copied ? <FaCheck className="text-emerald-400" /> : <FaCopy />}
-              <span>{copied ? "Copied" : "Copy"}</span>
-            </button>
           </div>
 
-          <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-4 sm:p-5 flex items-center justify-between hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
+          <div className="relative overflow-hidden rounded-[22px] border-l-[3px] border-l-primary-red border-y border-r border-white/[0.06] bg-transparent p-4 sm:p-5 flex items-center hover:-translate-y-1 hover:border-primary-red hover:border-l-primary-red hover:shadow-[0_0_25px_rgba(229,9,20,0.4),0_0_45px_rgba(229,9,20,0.2)] transition-all duration-300">
             <div className="flex items-center gap-4">
               <div className="text-primary-red text-xl sm:text-2xl">
                 <FaMapMarkerAlt />

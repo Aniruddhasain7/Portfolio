@@ -19,7 +19,7 @@ const Navbar = () => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
 
-      const sectionIds = ["home", "about", "skills", "education", "projects", "contact"];
+      const sectionIds = navLinks.map((link) => link.href.slice(1));
       const scrollPos = window.scrollY + 140;
 
       for (let i = sectionIds.length - 1; i >= 0; i--) {

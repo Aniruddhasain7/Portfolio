@@ -8,7 +8,7 @@ const Education = () => {
       period: "Aug 2023 – Jun 2027",
       points: [
         "Rigorous academic curriculum with deep emphasis on Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), and Database Management Systems (DBMS).",
-        "Engaged in hands-on practical labs and project building involving Computer Networks, Operating Systems, and Applied AI.",
+        "Engaged in hands-on practical labs and project building involving Computer Networks, Operating Systems.",
       ],
       tags: [
         "DSA",
@@ -16,7 +16,6 @@ const Education = () => {
         "Computer Networks",
         "OOP",
         "Operating Systems",
-        "Artificial Intelligence",
       ],
     },
   ];
